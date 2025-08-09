@@ -1,0 +1,20 @@
+# Port for MCP HTTP server connection
+mcp_chat.port (MCP Server Port) int 8081 1024 65535
+
+# Enable chat message relaying
+mcp_chat.relay_chat (Relay Chat Messages) bool true
+
+# Enable command execution via MCP
+mcp_chat.allow_commands (Allow Command Execution) bool true
+
+# Prefix for MCP-sent chat messages
+mcp_chat.chat_prefix (Chat Message Prefix) string [MCP]
+
+# Color for MCP messages (hex format)
+mcp_chat.text_color (Message Color) string #00ff00
+
+# HTTP request timeout in seconds
+mcp_chat.timeout (HTTP Timeout) int 10 1 60
+
+# Polling interval in seconds
+mcp_chat.poll_interval (Poll Interval) float 0.2 0.1 5.0

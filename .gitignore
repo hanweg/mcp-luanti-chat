@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Documentation builds
+_build/
+*.log
+
+# Minetest specific
+debug.txt
+minetest.conf.example
+
+# Project specific
+outrageous_tower.png
+test_virtual_player.md
+run_mcp_direct.sh
+run_mcp_server.sh
+
+# UV lock file (can be regenerated)
+uv.lock
+
+# Local examples and docs (already included in project)
+_examples/
+_docs/
+
+# Toeken files
+*-pat.txt
