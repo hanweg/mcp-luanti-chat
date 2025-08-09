@@ -165,6 +165,10 @@ Common nodes for building (NOT Minecraft blocks):
 - Decorative: `stonebrick`, `sandstone`, `brick`
 - Special: `water_source`, `lava_source`, `air`
 
+### Example:
+ "Build an outrageous tower with the base centered on x, y, z"
+<img width="1567" height="762" alt="outrageous_tower" src="https://github.com/user-attachments/assets/e7d68ff2-6b46-4d10-bf8e-2a406685a6f0" /> 
+
 ## Project Structure
 
 ```
