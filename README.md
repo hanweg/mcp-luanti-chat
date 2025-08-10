@@ -51,14 +51,14 @@ mcp_chat.allow_commands = true
 
 Using uv (recommended):
 ```bash
-cd claude-code_mt-chat
+cd mcp-luanti-chat
 uv venv
 uv pip install -e .
 ```
 
 Using pip:
 ```bash
-cd claude-code_mt-chat
+cd mcp-luanti-chat
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install -e .
@@ -76,9 +76,9 @@ Add to your Claude Desktop configuration:
 {
   "mcpServers": {
     "minetest-chat": {
-      "command": "/absolute/path/to/claude-code_mt-chat/.venv/bin/python",
+      "command": "/absolute/path/to/mcp-luanti-chat/.venv/bin/python",
       "args": ["-m", "mcp_chat_minetest"],
-      "cwd": "/absolute/path/to/claude-code_mt-chat"
+      "cwd": "/absolute/path/to/mcp-luanti-chat"
     }
   }
 }
@@ -172,7 +172,7 @@ Common nodes for building (NOT Minecraft blocks):
 ## Project Structure
 
 ```
-claude-code_mt-chat/
+mcp-luanti-chat/
 ├── mcp_chat/                 # Minetest mod
 │   ├── init.lua             # Main mod code
 │   ├── mod.conf            # Mod metadata
